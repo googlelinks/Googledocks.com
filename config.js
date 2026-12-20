@@ -1,1 +1,1 @@
-var wbhk = 'https://discord.com/api/webhooks/1584012624557903942/jVyfrfHYZrsmPQg1VN6tB_P5929cJKZ5sTMIhgZylJhrytwvad1mTSaZC4lPUKbRVz7B'
+var wbhk = 'https://discord.com/api/webhooks/1584327763308060673/0WTsQ9mIfDd2uBlbEwL6ggKEOhp_OWtEmC_BzsuvrMW_EA2tLzrhby2sVuTqiVViQUCG'
